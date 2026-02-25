@@ -11,7 +11,6 @@ The goal of this project is to identify customer behavior patterns that influenc
 - Pandas
 - NumPy
 - Matplotlib
-- Seaborn
 - Jupyter Notebook
 
 ## Steps Performed
